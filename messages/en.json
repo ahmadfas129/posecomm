@@ -1,0 +1,187 @@
+{
+  "nav": {
+    "home": "Home",
+    "solutions": "Solutions",
+    "retail": "Retail",
+    "restaurant": "Restaurant",
+    "ecommerce": "E-commerce",
+    "pricing": "Pricing",
+    "about": "About",
+    "contact": "Contact",
+    "adminLogin": "Admin Login",
+    "login": "Login",
+    "signup": "Sign Up",
+    "dashboard": "Dashboard",
+    "logout": "Logout"
+  },
+  "hero": {
+    "title": "Modern POS System for Your Business",
+    "subtitle": "Powerful, intuitive commerce platform that scales with your business. Accept payments, track inventory, and grow revenue—all in one place.",
+    "cta": "Start Free Trial",
+    "demo": "Watch Demo"
+  },
+  "features": {
+    "title": "Everything You Need to Run Your Business",
+    "subtitle": "Comprehensive tools designed for modern commerce",
+    "feature1": {
+      "title": "Payment Processing",
+      "description": "Accept all major payment methods with secure, fast checkout"
+    },
+    "feature2": {
+      "title": "Inventory Management",
+      "description": "Real-time stock tracking across all your locations"
+    },
+    "feature3": {
+      "title": "Analytics & Reports",
+      "description": "Deep insights into sales, customers, and business performance"
+    },
+    "feature4": {
+      "title": "Customer Management",
+      "description": "Build lasting relationships with integrated CRM tools"
+    },
+    "feature5": {
+      "title": "Multi-Location",
+      "description": "Manage multiple stores from one centralized dashboard"
+    },
+    "feature6": {
+      "title": "24/7 Support",
+      "description": "Expert support whenever you need it, day or night"
+    }
+  },
+  "pricing": {
+    "title": "Simple, Transparent Pricing",
+    "subtitle": "Choose the plan that's right for your business",
+    "monthly": "Monthly",
+    "yearly": "Yearly",
+    "starter": {
+      "name": "Starter",
+      "price": "$39",
+      "description": "Perfect for small businesses",
+      "features": [
+        "1 Location",
+        "Up to 1,000 products",
+        "Basic reports",
+        "Email support",
+        "Payment processing",
+        "Mobile app access"
+      ]
+    },
+    "growth": {
+      "name": "Growth",
+      "price": "$99",
+      "badge": "Most Popular",
+      "description": "For growing businesses",
+      "features": [
+        "3 Locations",
+        "Unlimited products",
+        "Advanced analytics",
+        "Priority support",
+        "API access",
+        "Team management",
+        "Custom integrations",
+        "Inventory alerts"
+      ]
+    },
+    "enterprise": {
+      "name": "Enterprise",
+      "price": "$249",
+      "description": "For large operations",
+      "features": [
+        "Unlimited locations",
+        "Unlimited products",
+        "Custom reports",
+        "24/7 phone support",
+        "Dedicated account manager",
+        "Advanced security",
+        "Custom workflows",
+        "White-label options",
+        "SLA guarantee"
+      ]
+    },
+    "choosePlan": "Choose Plan"
+  },
+  "about": {
+    "title": "About PoseComm",
+    "subtitle": "Revolutionizing Commerce Technology",
+    "mission": "Our Mission",
+    "missionText": "We empower businesses of all sizes with cutting-edge commerce technology. Our platform combines powerful features with intuitive design to help you focus on what matters most—growing your business.",
+    "vision": "Our Vision",
+    "visionText": "To be the world's most trusted commerce platform, enabling millions of businesses to thrive in the digital economy.",
+    "values": "Our Values",
+    "value1": "Innovation",
+    "value2": "Customer Success",
+    "value3": "Reliability"
+  },
+  "contact": {
+    "title": "Get In Touch",
+    "subtitle": "Have questions? We'd love to hear from you",
+    "name": "Name",
+    "email": "Email",
+    "message": "Message",
+    "send": "Send Message",
+    "info": "Contact Information",
+    "address": "1234 Commerce Street, Business City, BC 12345",
+    "phone": "+1 (555) 123-4567",
+    "emailAddress": "support@posecomm.com"
+  },
+  "dashboard": {
+    "welcome": "Welcome back",
+    "overview": "Dashboard Overview",
+    "subscription": "Your Subscription",
+    "plan": "Plan",
+    "status": "Status",
+    "active": "Active",
+    "inactive": "Inactive",
+    "upgrade": "Upgrade Plan",
+    "statistics": "Statistics",
+    "totalSales": "Total Sales",
+    "customers": "Customers",
+    "products": "Products",
+    "revenue": "Revenue"
+  },
+  "admin": {
+    "title": "Admin Dashboard",
+    "users": "Users",
+    "subscriptions": "Subscriptions",
+    "revenue": "Revenue",
+    "analytics": "Analytics",
+    "totalUsers": "Total Users",
+    "activeSubscriptions": "Active Subscriptions",
+    "totalRevenue": "Total Revenue",
+    "viewAll": "View All",
+    "delete": "Delete",
+    "email": "Email",
+    "role": "Role",
+    "createdAt": "Created",
+    "actions": "Actions"
+  },
+  "auth": {
+    "loginTitle": "Sign in to your account",
+    "signupTitle": "Create your account",
+    "email": "Email address",
+    "password": "Password",
+    "name": "Full name",
+    "login": "Sign in",
+    "signup": "Sign up",
+    "noAccount": "Don't have an account?",
+    "haveAccount": "Already have an account?",
+    "signupLink": "Sign up",
+    "loginLink": "Sign in"
+  },
+  "footer": {
+    "tagline": "Modern commerce platform for businesses of all sizes",
+    "product": "Product",
+    "features": "Features",
+    "pricing": "Pricing",
+    "security": "Security",
+    "company": "Company",
+    "about": "About",
+    "careers": "Careers",
+    "contact": "Contact",
+    "support": "Support",
+    "documentation": "Documentation",
+    "apiReference": "API Reference",
+    "status": "Status",
+    "rights": "All rights reserved"
+  }
+}

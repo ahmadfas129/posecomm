@@ -1,0 +1,187 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "solutions": "Solutions",
+    "retail": "Vente au détail",
+    "restaurant": "Restaurant",
+    "ecommerce": "E-commerce",
+    "pricing": "Tarifs",
+    "about": "À propos",
+    "contact": "Contact",
+    "adminLogin": "Connexion Admin",
+    "login": "Connexion",
+    "signup": "S'inscrire",
+    "dashboard": "Tableau de bord",
+    "logout": "Déconnexion"
+  },
+  "hero": {
+    "title": "Système POS Moderne pour Votre Entreprise",
+    "subtitle": "Plateforme de commerce puissante et intuitive qui évolue avec votre entreprise. Acceptez les paiements, suivez l'inventaire et augmentez les revenus—tout en un seul endroit.",
+    "cta": "Commencer l'essai gratuit",
+    "demo": "Voir la démo"
+  },
+  "features": {
+    "title": "Tout Ce Dont Vous Avez Besoin Pour Votre Entreprise",
+    "subtitle": "Outils complets conçus pour le commerce moderne",
+    "feature1": {
+      "title": "Traitement des paiements",
+      "description": "Acceptez tous les principaux modes de paiement avec un paiement sécurisé et rapide"
+    },
+    "feature2": {
+      "title": "Gestion des stocks",
+      "description": "Suivi des stocks en temps réel dans tous vos emplacements"
+    },
+    "feature3": {
+      "title": "Analyses et rapports",
+      "description": "Informations approfondies sur les ventes, les clients et les performances commerciales"
+    },
+    "feature4": {
+      "title": "Gestion des clients",
+      "description": "Établissez des relations durables avec des outils CRM intégrés"
+    },
+    "feature5": {
+      "title": "Multi-emplacements",
+      "description": "Gérez plusieurs magasins depuis un tableau de bord centralisé"
+    },
+    "feature6": {
+      "title": "Support 24/7",
+      "description": "Assistance d'experts quand vous en avez besoin, jour et nuit"
+    }
+  },
+  "pricing": {
+    "title": "Tarification Simple et Transparente",
+    "subtitle": "Choisissez le plan qui convient à votre entreprise",
+    "monthly": "Mensuel",
+    "yearly": "Annuel",
+    "starter": {
+      "name": "Débutant",
+      "price": "39€",
+      "description": "Parfait pour les petites entreprises",
+      "features": [
+        "1 Emplacement",
+        "Jusqu'à 1 000 produits",
+        "Rapports de base",
+        "Support par email",
+        "Traitement des paiements",
+        "Accès application mobile"
+      ]
+    },
+    "growth": {
+      "name": "Croissance",
+      "price": "99€",
+      "badge": "Le plus populaire",
+      "description": "Pour les entreprises en croissance",
+      "features": [
+        "3 Emplacements",
+        "Produits illimités",
+        "Analyses avancées",
+        "Support prioritaire",
+        "Accès API",
+        "Gestion d'équipe",
+        "Intégrations personnalisées",
+        "Alertes d'inventaire"
+      ]
+    },
+    "enterprise": {
+      "name": "Entreprise",
+      "price": "249€",
+      "description": "Pour les grandes opérations",
+      "features": [
+        "Emplacements illimités",
+        "Produits illimités",
+        "Rapports personnalisés",
+        "Support téléphonique 24/7",
+        "Gestionnaire de compte dédié",
+        "Sécurité avancée",
+        "Flux de travail personnalisés",
+        "Options marque blanche",
+        "Garantie SLA"
+      ]
+    },
+    "choosePlan": "Choisir le plan"
+  },
+  "about": {
+    "title": "À propos de PoseComm",
+    "subtitle": "Révolutionner la technologie du commerce",
+    "mission": "Notre mission",
+    "missionText": "Nous donnons aux entreprises de toutes tailles une technologie de commerce de pointe. Notre plateforme combine des fonctionnalités puissantes avec un design intuitif pour vous aider à vous concentrer sur ce qui compte le plus—développer votre entreprise.",
+    "vision": "Notre vision",
+    "visionText": "Être la plateforme de commerce la plus fiable au monde, permettant à des millions d'entreprises de prospérer dans l'économie numérique.",
+    "values": "Nos valeurs",
+    "value1": "Innovation",
+    "value2": "Réussite client",
+    "value3": "Fiabilité"
+  },
+  "contact": {
+    "title": "Contactez-nous",
+    "subtitle": "Vous avez des questions? Nous serions ravis de vous entendre",
+    "name": "Nom",
+    "email": "Email",
+    "message": "Message",
+    "send": "Envoyer le message",
+    "info": "Informations de contact",
+    "address": "1234 Commerce Street, Business City, BC 12345",
+    "phone": "+1 (555) 123-4567",
+    "emailAddress": "support@posecomm.com"
+  },
+  "dashboard": {
+    "welcome": "Bon retour",
+    "overview": "Aperçu du tableau de bord",
+    "subscription": "Votre abonnement",
+    "plan": "Plan",
+    "status": "Statut",
+    "active": "Actif",
+    "inactive": "Inactif",
+    "upgrade": "Mettre à niveau",
+    "statistics": "Statistiques",
+    "totalSales": "Ventes totales",
+    "customers": "Clients",
+    "products": "Produits",
+    "revenue": "Revenu"
+  },
+  "admin": {
+    "title": "Tableau de bord admin",
+    "users": "Utilisateurs",
+    "subscriptions": "Abonnements",
+    "revenue": "Revenu",
+    "analytics": "Analyses",
+    "totalUsers": "Total utilisateurs",
+    "activeSubscriptions": "Abonnements actifs",
+    "totalRevenue": "Revenu total",
+    "viewAll": "Voir tout",
+    "delete": "Supprimer",
+    "email": "Email",
+    "role": "Rôle",
+    "createdAt": "Créé",
+    "actions": "Actions"
+  },
+  "auth": {
+    "loginTitle": "Connectez-vous à votre compte",
+    "signupTitle": "Créez votre compte",
+    "email": "Adresse email",
+    "password": "Mot de passe",
+    "name": "Nom complet",
+    "login": "Se connecter",
+    "signup": "S'inscrire",
+    "noAccount": "Vous n'avez pas de compte?",
+    "haveAccount": "Vous avez déjà un compte?",
+    "signupLink": "S'inscrire",
+    "loginLink": "Se connecter"
+  },
+  "footer": {
+    "tagline": "Plateforme de commerce moderne pour entreprises de toutes tailles",
+    "product": "Produit",
+    "features": "Fonctionnalités",
+    "pricing": "Tarifs",
+    "security": "Sécurité",
+    "company": "Entreprise",
+    "about": "À propos",
+    "careers": "Carrières",
+    "contact": "Contact",
+    "support": "Support",
+    "documentation": "Documentation",
+    "apiReference": "Référence API",
+    "status": "Statut",
+    "rights": "Tous droits réservés"
+  }
+}

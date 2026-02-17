@@ -1,0 +1,187 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "solutions": "Soluciones",
+    "retail": "Minorista",
+    "restaurant": "Restaurante",
+    "ecommerce": "Comercio electrónico",
+    "pricing": "Precios",
+    "about": "Acerca de",
+    "contact": "Contacto",
+    "adminLogin": "Inicio Admin",
+    "login": "Iniciar sesión",
+    "signup": "Registrarse",
+    "dashboard": "Panel",
+    "logout": "Cerrar sesión"
+  },
+  "hero": {
+    "title": "Sistema POS Moderno para Tu Negocio",
+    "subtitle": "Plataforma de comercio potente e intuitiva que escala con tu negocio. Acepta pagos, rastrea inventario y aumenta ingresos—todo en un solo lugar.",
+    "cta": "Comenzar Prueba Gratis",
+    "demo": "Ver Demo"
+  },
+  "features": {
+    "title": "Todo Lo Que Necesitas Para Tu Negocio",
+    "subtitle": "Herramientas completas diseñadas para el comercio moderno",
+    "feature1": {
+      "title": "Procesamiento de Pagos",
+      "description": "Acepta todos los métodos de pago principales con checkout seguro y rápido"
+    },
+    "feature2": {
+      "title": "Gestión de Inventario",
+      "description": "Seguimiento de stock en tiempo real en todas tus ubicaciones"
+    },
+    "feature3": {
+      "title": "Análisis e Informes",
+      "description": "Información profunda sobre ventas, clientes y rendimiento empresarial"
+    },
+    "feature4": {
+      "title": "Gestión de Clientes",
+      "description": "Construye relaciones duraderas con herramientas CRM integradas"
+    },
+    "feature5": {
+      "title": "Multi-Ubicación",
+      "description": "Gestiona múltiples tiendas desde un panel centralizado"
+    },
+    "feature6": {
+      "title": "Soporte 24/7",
+      "description": "Soporte experto cuando lo necesites, día o noche"
+    }
+  },
+  "pricing": {
+    "title": "Precios Simples y Transparentes",
+    "subtitle": "Elige el plan adecuado para tu negocio",
+    "monthly": "Mensual",
+    "yearly": "Anual",
+    "starter": {
+      "name": "Inicial",
+      "price": "$39",
+      "description": "Perfecto para pequeñas empresas",
+      "features": [
+        "1 Ubicación",
+        "Hasta 1,000 productos",
+        "Informes básicos",
+        "Soporte por email",
+        "Procesamiento de pagos",
+        "Acceso a app móvil"
+      ]
+    },
+    "growth": {
+      "name": "Crecimiento",
+      "price": "$99",
+      "badge": "Más Popular",
+      "description": "Para negocios en crecimiento",
+      "features": [
+        "3 Ubicaciones",
+        "Productos ilimitados",
+        "Análisis avanzado",
+        "Soporte prioritario",
+        "Acceso API",
+        "Gestión de equipo",
+        "Integraciones personalizadas",
+        "Alertas de inventario"
+      ]
+    },
+    "enterprise": {
+      "name": "Empresarial",
+      "price": "$249",
+      "description": "Para operaciones grandes",
+      "features": [
+        "Ubicaciones ilimitadas",
+        "Productos ilimitados",
+        "Informes personalizados",
+        "Soporte telefónico 24/7",
+        "Gestor de cuenta dedicado",
+        "Seguridad avanzada",
+        "Flujos de trabajo personalizados",
+        "Opciones de marca blanca",
+        "Garantía SLA"
+      ]
+    },
+    "choosePlan": "Elegir Plan"
+  },
+  "about": {
+    "title": "Acerca de PoseComm",
+    "subtitle": "Revolucionando la Tecnología de Comercio",
+    "mission": "Nuestra Misión",
+    "missionText": "Empoderamos negocios de todos los tamaños con tecnología de comercio de vanguardia. Nuestra plataforma combina características potentes con diseño intuitivo para ayudarte a enfocarte en lo más importante—hacer crecer tu negocio.",
+    "vision": "Nuestra Visión",
+    "visionText": "Ser la plataforma de comercio más confiable del mundo, permitiendo que millones de negocios prosperen en la economía digital.",
+    "values": "Nuestros Valores",
+    "value1": "Innovación",
+    "value2": "Éxito del Cliente",
+    "value3": "Confiabilidad"
+  },
+  "contact": {
+    "title": "Contacta",
+    "subtitle": "¿Tienes preguntas? Nos encantaría escucharte",
+    "name": "Nombre",
+    "email": "Correo",
+    "message": "Mensaje",
+    "send": "Enviar Mensaje",
+    "info": "Información de Contacto",
+    "address": "1234 Commerce Street, Business City, BC 12345",
+    "phone": "+1 (555) 123-4567",
+    "emailAddress": "support@posecomm.com"
+  },
+  "dashboard": {
+    "welcome": "Bienvenido de nuevo",
+    "overview": "Resumen del Panel",
+    "subscription": "Tu Suscripción",
+    "plan": "Plan",
+    "status": "Estado",
+    "active": "Activo",
+    "inactive": "Inactivo",
+    "upgrade": "Mejorar Plan",
+    "statistics": "Estadísticas",
+    "totalSales": "Ventas Totales",
+    "customers": "Clientes",
+    "products": "Productos",
+    "revenue": "Ingresos"
+  },
+  "admin": {
+    "title": "Panel de Administración",
+    "users": "Usuarios",
+    "subscriptions": "Suscripciones",
+    "revenue": "Ingresos",
+    "analytics": "Análisis",
+    "totalUsers": "Total Usuarios",
+    "activeSubscriptions": "Suscripciones Activas",
+    "totalRevenue": "Ingresos Totales",
+    "viewAll": "Ver Todo",
+    "delete": "Eliminar",
+    "email": "Correo",
+    "role": "Rol",
+    "createdAt": "Creado",
+    "actions": "Acciones"
+  },
+  "auth": {
+    "loginTitle": "Inicia sesión en tu cuenta",
+    "signupTitle": "Crea tu cuenta",
+    "email": "Correo electrónico",
+    "password": "Contraseña",
+    "name": "Nombre completo",
+    "login": "Iniciar sesión",
+    "signup": "Registrarse",
+    "noAccount": "¿No tienes cuenta?",
+    "haveAccount": "¿Ya tienes cuenta?",
+    "signupLink": "Registrarse",
+    "loginLink": "Iniciar sesión"
+  },
+  "footer": {
+    "tagline": "Plataforma de comercio moderna para negocios de todos los tamaños",
+    "product": "Producto",
+    "features": "Características",
+    "pricing": "Precios",
+    "security": "Seguridad",
+    "company": "Empresa",
+    "about": "Acerca de",
+    "careers": "Carreras",
+    "contact": "Contacto",
+    "support": "Soporte",
+    "documentation": "Documentación",
+    "apiReference": "Referencia API",
+    "status": "Estado",
+    "rights": "Todos los derechos reservados"
+  }
+}
